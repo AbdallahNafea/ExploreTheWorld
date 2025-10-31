@@ -1,0 +1,31 @@
+[
+  { "id": 1, "name": "Classic Eggs Benedict", "description": "Poached eggs, Canadian bacon, toasted muffin, hollandaise.", "price": 12.5, "category": "Breakfast", "rating": 4.7, "image": "eggs-benedict.jpg", "ingredients": "eggs, bacon, muffin, hollandaise", "calories": 420 },
+  { "id": 2, "name": "Avocado Toast", "description": "Sourdough, smashed avocado, heirloom tomato, feta.", "price": 9.0, "category": "Breakfast", "rating": 4.8, "image": "avocado-toast.jpg", "ingredients": "sourdough, avocado, tomato, feta", "calories": 350 },
+  { "id": 3, "name": "Buttermilk Pancakes", "description": "Stacked pancakes, maple syrup, berries.", "price": 8.5, "category": "Breakfast", "rating": 4.6, "image": "pancakes.jpg", "ingredients": "flour, milk, eggs, berries", "calories": 500 },
+  { "id": 4, "name": "Granola Parfait", "description": "Greek yogurt, house granola, honey, fruit.", "price": 7.0, "category": "Breakfast", "rating": 4.5, "image": "parfait.jpg", "ingredients": "yogurt, granola, honey, fruit", "calories": 300 },
+  { "id": 5, "name": "Omelette Royale", "description": "Three-egg omelette, cheese, mushrooms, spinach.", "price": 10.0, "category": "Breakfast", "rating": 4.7, "image": "omelette.jpg", "ingredients": "eggs, cheese, mushrooms, spinach", "calories": 370 },
+
+  { "id": 6, "name": "Truffle Burger", "description": "Beef patty, truffle aioli, arugula, brioche bun.", "price": 15.0, "category": "Lunch", "rating": 4.8, "image": "truffle-burger.jpg", "ingredients": "beef, bun, truffle aioli, arugula", "calories": 680 },
+  { "id": 7, "name": "Grilled Chicken Salad", "description": "Mixed greens, chicken, vinaigrette, roasted sesame.", "price": 13.0, "category": "Lunch", "rating": 4.6, "image": "chicken-salad.jpg", "ingredients": "chicken, greens, vinaigrette, sesame", "calories": 440 },
+  { "id": 8, "name": "Quiche Lorraine", "description": "French-style quiche with bacon, cheese, leek.", "price": 11.5, "category": "Lunch", "rating": 4.5, "image": "quiche.jpg", "ingredients": "eggs, bacon, cheese, leek", "calories": 410 },
+  { "id": 9, "name": "Roasted Veggie Wrap", "description": "Flatbread, roasted vegetables, hummus.", "price": 10.0, "category": "Lunch", "rating": 4.4, "image": "veggie-wrap.jpg", "ingredients": "flatbread, vegetables, hummus", "calories": 330 },
+  { "id": 10, "name": "Prawn Tacos", "description": "Corn tortillas, prawns, slaw, chipotle mayo.", "price": 13.5, "category": "Lunch", "rating": 4.7, "image": "prawn-tacos.jpg", "ingredients": "prawns, tortillas, slaw, mayo", "calories": 370 },
+
+  { "id": 11, "name": "Seared Salmon", "description": "Wild salmon, lemon butter, asparagus, risotto.", "price": 20.0, "category": "Dinner", "rating": 4.9, "image": "salmon.jpg", "ingredients": "salmon, lemon, asparagus, risotto", "calories": 540 },
+  { "id": 12, "name": "Filet Mignon", "description": "8oz center-cut beef, potato purée, red wine jus.", "price": 35.0, "category": "Dinner", "rating": 4.9, "image": "filet-mignon.jpg", "ingredients": "beef, potato, red wine jus", "calories": 670 },
+  { "id": 13, "name": "Vegan Curry Bowl", "description": "Chickpeas, coconut curry, rice, lime.", "price": 16.0, "category": "Dinner", "rating": 4.8, "image": "vegan-curry.jpg", "ingredients": "chickpeas, coconut, rice, lime", "calories": 460 },
+  { "id": 14, "name": "Duck Confit", "description": "Crispy duck leg, garlic potato, cherry sauce.", "price": 29.0, "category": "Dinner", "rating": 4.7, "image": "duck-confit.jpg", "ingredients": "duck, potato, cherry", "calories": 790 },
+  { "id": 15, "name": "Lamb Shank", "description": "Slow-braised lamb, root vegetables, rosemary jus.", "price": 28.0, "category": "Dinner", "rating": 4.8, "image": "lamb-shank.jpg", "ingredients": "lamb, vegetables, rosemary", "calories": 810 },
+
+  { "id": 16, "name": "Lemon Tart", "description": "Shortcrust, tangy lemon curd, torched meringue.", "price": 7.0, "category": "Desserts", "rating": 4.9, "image": "lemon-tart.jpg", "ingredients": "lemon, pastry, meringue", "calories": 280 },
+  { "id": 17, "name": "Chocolate Fondant", "description": "Warm chocolate cake, molten center, vanilla ice cream.", "price": 8.0, "category": "Desserts", "rating": 4.8, "image": "chocolate-fondant.jpg", "ingredients": "chocolate, eggs, ice cream", "calories": 410 },
+  { "id": 18, "name": "Pistachio Gelato", "description": "Homemade, creamy pistachio ice cream.", "price": 6.0, "category": "Desserts", "rating": 4.7, "image": "gelato.jpg", "ingredients": "milk, pistachio, sugar", "calories": 230 },
+  { "id": 19, "name": "Tiramisu", "description": "Classic Italian dessert, mascarpone, espresso.", "price": 7.5, "category": "Desserts", "rating": 4.9, "image": "tiramisu.jpg", "ingredients": "mascarpone, coffee, ladyfingers", "calories": 330 },
+  { "id": 20, "name": "Crème Brûlée", "description": "Rich vanilla custard with caramelized sugar top.", "price": 7.5, "category": "Desserts", "rating": 4.7, "image": "creme-brulee.jpg", "ingredients": "vanilla, cream, sugar", "calories": 250 },
+
+  { "id": 21, "name": "House Espresso", "description": "Single-origin, roasted daily.", "price": 3.5, "category": "Drinks", "rating": 4.9, "image": "espresso.jpg", "ingredients": "espresso beans, water", "calories": 12 },
+  { "id": 22, "name": "Chai Latte", "description": "Spiced tea, steamed milk, honey.", "price": 4.0, "category": "Drinks", "rating": 4.7, "image": "chai-latte.jpg", "ingredients": "tea, milk, spices, honey", "calories": 140 },
+  { "id": 23, "name": "Fresh Lemonade", "description": "Cold-pressed lemon, sugar, mint.", "price": 4.0, "category": "Drinks", "rating": 4.6, "image": "lemonade.jpg", "ingredients": "lemon, sugar, mint", "calories": 100 },
+  { "id": 24, "name": "Classic Mojito", "description": "White rum, lime, mint, soda.", "price": 8.0, "category": "Drinks", "rating": 4.7, "image": "mojito.jpg", "ingredients": "rum, lime, mint, soda", "calories": 180 },
+  { "id": 25, "name": "Berry Smoothie", "description": "Seasonal berries, yogurt, chia.", "price": 5.5, "category": "Drinks", "rating": 4.8, "image": "smoothie.jpg", "ingredients": "berries, yogurt, chia", "calories": 220 }
+]

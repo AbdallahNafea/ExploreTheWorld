@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Olivia R.", "review": "The ambiance and flavors are unmatched. A true gem!", "rating": 5, "image": "olivia.jpg", "date": "2025-08-20" },
+  { "id": 2, "name": "Liam N.", "review": "From the starters to dessert, everything was perfection.", "rating": 5, "image": "liam.jpg", "date": "2025-09-01" },
+  { "id": 3, "name": "Sophia L.", "review": "Loved the dark mode. The vegan curry is a must-try!", "rating": 4, "image": "sophia.jpg", "date": "2025-07-30" },
+  { "id": 4, "name": "Noah K.", "review": "Booked a table with ease—lovely staff and cozy vibes.", "rating": 5, "image": "noah.jpg", "date": "2025-09-12" },
+  { "id": 5, "name": "Amelia W.", "review": "My favorite dessert place in town! Gorgeous gallery.", "rating": 5, "image": "amelia.jpg", "date": "2025-10-01" },
+  { "id": 6, "name": "James B.", "review": "Delicio’s events always impress. Live music night was magical.", "rating": 4, "image": "james.jpg", "date": "2025-08-16" }
+]

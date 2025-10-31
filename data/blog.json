@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "New Recipe of the Month: Truffle Pasta",
+    "image": "truffle-pasta.jpg",
+    "preview": "Try our chef’s decadent truffle pasta, made with fresh ingredients and love.",
+    "content": "Step behind the scenes as our chef prepares the signature truffle pasta—from hand-making noodles to garnishing with shaved truffle. Available for a limited time only!",
+    "date": "2025-10-01"
+  },
+  {
+    "id": 2,
+    "title": "Wine Tasting Event Success",
+    "image": "wine-tasting.jpg",
+    "preview": "A recap of our exclusive wine tasting evening, with sommelier tips and guest highlights.",
+    "content": "Guests enjoyed hand-picked selections from France and New Zealand, paired with gourmet cheeses and small plates from the kitchen. Follow us for future event news!",
+    "date": "2025-09-15"
+  },
+  {
+    "id": 3,
+    "title": "Dessert Spotlight: Pistachio Gelato",
+    "image": "gelato.jpg",
+    "preview": "Our homemade pistachio gelato stands out with its rich flavor and silky texture.",
+    "content": "Crafted in-house using Sicilian pistachios, this dessert is a favorite for guests who crave a light yet indulgent finish to their meal.",
+    "date": "2025-08-22"
+  },
+  {
+    "id": 4,
+    "title": "Exclusive Interview with Head Chef Lucien",
+    "image": "chef-lucien.jpg",
+    "preview": "Chef Lucien shares inspirations, kitchen secrets, and what’s next for Delicio.",
+    "content": "Read about Chef Lucien’s culinary journey, his philosophy on combining tradition and innovation, and his favorite dish to cook for family.",
+    "date": "2025-10-04"
+  }
+]

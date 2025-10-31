@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="ExploreTheWorld – discover destinations, tips, and inspiration for your next adventure." />
+    <title>ExploreTheWorld</title>
+
+    <!-- Google Font: Poppins (clean modern look) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="images/icon.png" type="image/x-icon">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Header / Navbar -->
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="#home" class="logo" aria-label="Go to home">ExploreTheWorld 🌎</a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i class="ph ph-list"></i>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#tips">Tips</a></li>
+                <li><a href="#facts">Facts</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contributors">Contributors</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <!-- Set your background image in CSS: .hero { background-image: url('images/hero.jpg'); } -->
+            <div class="hero-overlay">
+                <div class="container hero-content reveal">
+                    <h1>Discover The Beauty of the World</h1>
+                    <p>Find the best places, plan smarter, and travel happier.</p>
+                    <a href="#destinations" class="btn btn-primary">Start Exploring</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations Section (Intro + Destination 1) -->
+        <section id="destinations" class="section dest-section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2>Top Destinations</h2>
+                    <p>Handpicked places to spark your wanderlust.</p>
+                </header>
+                <div class="destination-layout">
+                    <div class="destination-media reveal">
+                        <img src="images/paris.jpg" alt="Paris, France" loading="lazy" />
+                    </div>
+                    <div class="destination-content reveal">
+                        <h3>Paris, France</h3>
+                        <p>
+                            Paris, the City of Light, is one of the most romantic and visited cities in the world. It’s
+                            home to the iconic Eiffel Tower, the Louvre Museum, and charming streets lined with cafés
+                            and bakeries. Visitors can stroll along the Seine River, explore Montmartre’s artistic
+                            vibes, and enjoy world-class cuisine. Whether it’s art, history, or fashion, Paris has
+                            something timeless for everyone.
+                        </p>
+                        <p>
+                            Beyond its landmarks, Paris charms visitors with its atmosphere. Street musicians fill the
+                            air with melodies, artists paint by the Seine, and every café feels like a story waiting to
+                            be told. Each neighborhood — from the elegant Champs-Élysées to the bohemian Latin Quarter —
+                            has its own personality. Whether you’re exploring hidden gardens or enjoying sunset views
+                            from Montparnasse Tower, Paris leaves a lasting impression of beauty and romance.
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destination 2 -->
+        <section id="destination-2" class="section dest-section">
+            <div class="container">
+                <div class="destination-layout">
+                    <div class="destination-media reveal">
+                        <img src="images/tokyo.jpg" alt="Tokyo, Japan" loading="lazy" />
+                    </div>
+                    <div class="destination-content reveal">
+                        <h3>Tokyo, Japan</h3>
+                        <p>
+                            Tokyo is a dazzling blend of tradition and technology. From ancient temples like Sensō-ji to
+                            neon-lit districts such as Shibuya and Akihabara, it captures both the old and new Japan.
+                            The city is famous for its sushi, fashion, and punctual trains. Every corner reveals
+                            something exciting — whether it’s a quiet garden, a futuristic building, or a cozy ramen
+                            shop.
+                        </p>
+                        <p>
+                            Tokyo’s rhythm is fast yet balanced by moments of peace. Visit traditional tea houses,
+                            witness cherry blossoms in Ueno Park, or see the city glow from the Tokyo Skytree at night.
+                            The capital is a gateway to Japan’s unique culture — where respect, innovation, and
+                            creativity come together. From futuristic robots to ancient shrines, Tokyo proves that
+                            harmony between old and new is not only possible but breathtaking.
+                        </p>
+                        <p>
+                            Tokyo is a city where ancient traditions meet futuristic innovation. From peaceful temples
+                            to glowing skyscrapers, it offers endless contrasts. Whether enjoying sushi in Tsukiji or
+                            the skyline from Shibuya Crossing, every moment feels alive. Tokyo truly captures the spirit
+                            of modern Japan.
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destination 3 -->
+        <section id="destination-3" class="section dest-section">
+            <div class="container">
+                <div class="destination-layout">
+                    <div class="destination-media reveal">
+                        <img src="images/turkey.jpg" alt="Istanbul, Turkey" loading="lazy" />
+                    </div>
+                    <div class="destination-content reveal">
+                        <h3>Istanbul, Turkey</h3>
+                        <p>
+                            Istanbul sits at the crossroads of Europe and Asia, offering a fascinating mix of cultures
+                            and architecture. The Hagia Sophia, Blue Mosque, and Grand Bazaar are must-see landmarks.
+                            Visitors can cruise along the Bosphorus, savor Turkish tea and baklava, and experience the
+                            city’s vibrant energy. Istanbul is where history meets modern life in the most colorful way.
+                        </p>
+                        <p>
+                            Every street in Istanbul tells a story of empires and traditions. The aroma of spices fills
+                            the bazaars, while the call to prayer echoes across the skyline of domes and minarets.
+                            Visitors can taste flavorful dishes like kebabs and simit while watching the sunset from
+                            Galata Tower. With its rich past and lively culture, Istanbul offers an unforgettable
+                            journey between continents and centuries.
+
+                        </p>
+                        <p>
+                            Istanbul blends East and West in a single breathtaking view. Wander through colorful
+                            bazaars, taste authentic Turkish coffee, and admire the stunning mosques. The city’s mix of
+                            history and modern life makes it an unforgettable stop for every traveler.
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destination 4 -->
+        <section id="destination-4" class="section dest-section">
+            <div class="container">
+                <div class="destination-layout">
+                    <div class="destination-media reveal">
+                        <img src="images/swit.jpg" alt="Bern, Switzerland" loading="lazy" />
+                    </div>
+                    <div class="destination-content reveal">
+                        <h3>Bern, Switzerland</h3>
+                        <p>
+                            Bern, the charming capital of Switzerland, is known for its medieval old town and scenic
+                            beauty. The Aare River winds around its historic center, filled with arcaded streets and
+                            clock towers. Visitors can explore the Bear Park, the Einstein House, and enjoy stunning
+                            views from the Rosengarten. With its calm atmosphere, Bern perfectly reflects Swiss quality
+                            and elegance.
+                        </p>
+                        <p>
+                            The charm of Bern lies in its calm rhythm and perfect blend of history and nature. The
+                            city’s sandstone buildings glow warmly under the sun, and trams glide quietly through the
+                            streets. Locals enjoy swimming in the Aare River during summer or sipping hot chocolate in
+                            winter cafés. Surrounded by mountains and meadows, Bern feels both peaceful and alive — a
+                            hidden gem at the heart of Switzerland.
+
+                        </p>
+                        <p>Bern charms visitors with its peaceful rhythm and medieval streets. The Aare River, red
+                            roofs, and scenic bridges make it a postcard come to life. Whether you’re exploring museums
+                            or enjoying Swiss chocolate, Bern’s calm beauty never disappoints.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destination 5 -->
+        <section id="destination-5" class="section dest-section">
+            <div class="container">
+                <div class="destination-layout">
+                    <div class="destination-media reveal">
+                        <img src="images/nyc.jpg" alt="New York City, USA" loading="lazy" />
+                    </div>
+                    <div class="destination-content reveal">
+                        <h3>New York City, USA</h3>
+                        <p>
+                            New York City is a symbol of ambition, diversity, and endless energy. From Times Square and
+                            Central Park to the Statue of Liberty, the city offers an unforgettable experience. Each
+                            neighborhood — from Manhattan to Brooklyn — has its own unique character. Whether it’s
+                            catching a Broadway show, shopping in SoHo, or walking the Brooklyn Bridge, NYC never
+                            sleeps.
+                        </p>
+                        <p>
+                            Beyond its skyline, New York is a city of stories and dreams. Street performers in Central
+                            Park, artists in Brooklyn, and the hum of taxis all blend into its iconic energy. Visitors
+                            can explore world-class museums, dine from every cuisine imaginable, and experience the
+                            heartbeat of modern culture. Whether it’s your first visit or your tenth, New York always
+                            feels new.
+
+                        </p>
+                        <p>
+                            New York buzzes with creativity, ambition, and nonstop motion. From Broadway shows to quiet
+                            Central Park walks, it’s a city of endless experiences. Every visit feels different — full
+                            of energy, culture, and inspiration.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destination 6 -->
+        <section id="destination-6" class="section dest-section">
+            <div class="container">
+                <div class="destination-layout">
+                    <div class="destination-media reveal">
+                        <img src="images/maldives.jpg" alt="Maldives" loading="lazy" />
+                    </div>
+                    <div class="destination-content reveal">
+                        <h3>Maldives</h3>
+                        <p>
+                            The Maldives is a tropical paradise of crystal-clear waters and white sandy beaches. Located
+                            in the Indian Ocean, it’s a dream destination for honeymooners and travelers seeking
+                            relaxation. Visitors can stay in overwater villas, snorkel among coral reefs, and watch the
+                            sun set over turquoise lagoons. The Maldives offers pure tranquility and natural beauty like
+                            no other.
+                        </p>
+                        <p>
+                            Every island in the Maldives feels like a private paradise. Colorful coral reefs surround
+                            the atolls, home to tropical fish, turtles, and manta rays. Guests can enjoy candlelit
+                            dinners by the ocean, go diving beneath crystal waters, or simply relax under swaying palm
+                            trees. Life here moves slowly, offering the perfect escape from the noise of the world —
+                            just endless sea, sky, and peace.
+
+                        </p>
+                        <p>
+                            The Maldives is pure paradise — turquoise water, soft sand, and endless sunshine. Perfect
+                            for relaxing, snorkeling, or simply escaping reality. It’s a place where time slows down,
+                            and nature takes center stage.
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Travel Tips Section -->
+        <section id="tips" class="section alt">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2>Travel Tips & Advice</h2>
+                    <p>Quick ideas to make every trip smoother.</p>
+                </header>
+                <div class="tips-grid">
+                    <article class="tip-card reveal">
+                        <i class="ph ph-suitcase"></i>
+                        <h3>Pack light and smart</h3>
+                        <p>Choose versatile clothing and organize with packing cubes.</p>
+                    </article>
+                    <article class="tip-card reveal">
+                        <i class="ph ph-battery-charging"></i>
+                        <h3>Carry a power bank</h3>
+                        <p>Keep your devices alive for maps, photos, and tickets.</p>
+                    </article>
+                    <article class="tip-card reveal">
+                        <i class="ph ph-translate"></i>
+                        <h3>Learn local phrases</h3>
+                        <p>Break the ice and show respect with a few key words.</p>
+                    </article>
+                    <article class="tip-card reveal">
+                        <i class="ph ph-ticket"></i>
+                        <h3>Book early</h3>
+                        <p>Grab better prices on flights, stays, and experiences.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Travel Facts Section -->
+        <section id="facts" class="section facts-section alt">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2>Fun Travel Facts ✈️</h2>
+                    <p>Discover interesting facts about our beautiful world.</p>
+                </header>
+                <div class="facts-grid">
+                    <div class="fact-card reveal">✈️ The shortest commercial flight in the world lasts just 90 seconds —
+                        between two islands in Scotland!</div>
+                    <div class="fact-card reveal">🗺️ There are over 195 countries in the world — each with its own
+                        unique culture and beauty.</div>
+                    <div class="fact-card reveal">🌋 Iceland has no mosquitoes at all.</div>
+                    <div class="fact-card reveal">🏝️ The Maldives is made up of over 1,000 small coral islands.</div>
+                    <div class="fact-card reveal">🚄 Japan’s bullet trains can reach speeds over 300 km/h and are almost
+                        never late.</div>
+                    <div class="fact-card reveal">🏰 Switzerland has more than 1,500 lakes — you’re never more than 10
+                        miles from one.</div>
+                    <div class="fact-card reveal">🌅 The Sahara Desert is roughly the same size as the entire United
+                        States.</div>
+                    <div class="fact-card reveal">🗻 Mount Everest grows about 4 millimeters taller every year due to
+                        shifting tectonic plates.</div>
+                    <div class="fact-card reveal">🐘 Africa is the only continent that stretches across all four
+                        hemispheres.</div>
+                    <div class="fact-card reveal">🗽 The Statue of Liberty was a gift from France to the United States
+                        in 1886.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section (Part 1) -->
+        <section id="gallery" class="section gallery-section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2>Gallery</h2>
+                    <p>Snapshots from journeys around the globe.</p>
+                </header>
+                <div class="gallery-grid">
+                    <!-- First 3 images -->
+                    <img class="gallery-item reveal" src="images/china.jpg" data-full="images/china.jpg" alt="China"
+                        loading="lazy" />
+                    <img class="gallery-item reveal" src="images/la.jpg" data-full="images/la.jpg" alt="Los Angeles"
+                        loading="lazy" />
+                    <img class="gallery-item reveal" src="images/librty.jpg" data-full="images/librty.jpg" alt="Liberty"
+                        loading="lazy" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section (Part 2) -->
+        <section id="gallery-2" class="section gallery-section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2>Gallery</h2>
+                    <p>More moments from travels worldwide.</p>
+                </header>
+                <div class="gallery-grid">
+                    <!-- Next 3 images -->
+                    <img class="gallery-item reveal" src="images/pyramids.jpg" data-full="images/pyramids.jpg"
+                        alt="Pyramids" loading="lazy" />
+                    <img class="gallery-item reveal" src="images/rome.jpg" data-full="images/rome.jpg" alt="Rome"
+                        loading="lazy" />
+                    <img class="gallery-item reveal" src="images/russia.jpg" data-full="images/russia.jpg" alt="Russia"
+                        loading="lazy" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox (shared for both gallery parts) -->
+        <div id="lightbox" aria-hidden="true" role="dialog">
+            <button class="lightbox-close" aria-label="Close">
+                <i class="ph ph-x"></i>
+            </button>
+            <img id="lightbox-image" src="" alt="Expanded view" />
+        </div>
+
+        <!-- About Section -->
+        <section id="about" class="section alt">
+            <div class="container about-wrap">
+                <div class="about-text reveal">
+                    <h2>About ExploreWorld</h2>
+                    <p>
+                        ExploreWorld helps travelers discover new destinations and plan their next adventure easily.
+                        Find curated guides, practical tips, and inspiring photos.
+                    </p>
+                    <p>
+                        Built to be simple, modern, and a pleasure to browse on any device.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contributors Section -->
+        <section id="contributors" class="section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2>Contributors</h2>
+                    <p>Students who contributed to this project and supervising professor.</p>
+                </header>
+                <div class="contributors-grid">
+                    <article class="contrib-card prof reveal">
+                        <i class="ph ph-graduation-cap"></i>
+                        <h3>Professor</h3>
+                        <p>Dr. Eman Haggag</p>
+                    </article>
+
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Omar Farag</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Marwan Bassem</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Abullah Mohamed</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Omar Ahmed</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Mazen Fekry</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Amr Yosri</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Moaz Ashraf</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Mohamed Ahmed</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Ismael Hisham</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Yassin Adil</p>
+                    </article>
+                    <article class="contrib-card reveal"><i class="ph ph-user"></i>
+                        <p>Yosif Hany</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2>Contact</h2>
+                    <p>Have a question or suggestion? Send a message.</p>
+                </header>
+                <form id="contact-form" class="contact-form reveal" novalidate>
+                    <div class="form-row">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required />
+                        <small class="error" id="error-name"></small>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                        <small class="error" id="error-email"></small>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can we help?"
+                            required></textarea>
+                        <small class="error" id="error-message"></small>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <p>© <span id="year"></span> ExploreTheWorld. All rights reserved.</p>
+            <div class="socials">
+                <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                <a href="#" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top -->
+    <button id="backToTop" aria-label="Back to top"><i class="ph ph-arrow-up"></i></button>
+
+    <!-- Scripts -->
+    <script src="./script.js"></script>
+</body>
+
+</html>
